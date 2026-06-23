@@ -4,7 +4,7 @@
 
 ## About Me
 - 💻 Interested in AI Agents, Full-Stack Development, and Cybersecurity
-- 🌱 Currently learning LangGraph, AI Engineering, and Web Development
+- 🌱 Currently learning AI Engineering, and Web Development
 - 🚀 Building projects to strengthen my software development skills
 
 ## Skills
